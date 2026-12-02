@@ -106,7 +106,7 @@ def faqs():
 
 STUDY_PAGES = {
     "Your returns": live_queue,
-    "Simulation data": simulation_data,
+    "Data Visualisation": simulation_data,
     "Features & labels": features_and_labels,
     "Experiment design": experiment_design,
     "Return evaluation": evidence,
