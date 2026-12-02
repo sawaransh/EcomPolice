@@ -3,7 +3,7 @@
 1. Open **Your returns**. Choose a seed and press **Generate & score requests**. Each seed creates a reproducible population of fictional shoppers. Every row represents a submitted return.
 2. Read an order card aloud. The model sees the category, value, stated reason, elapsed days, number of earlier requests and earlier defect claims. The gold badge sends a case to a simulated review queue when its estimated probability reaches or exceeds the chosen cutoff.
 3. Turn on **Reveal simulator’s answer key**. Show one false alarm and one missed fraud using the Queue menu. Both mistakes have a cost. Reviewing a legitimate request delays a refund. Clearing a fraudulent one can cost the merchant money.
-4. Use **Simulation data** to show how common fraud is in each test population. Open **Features & labels** for a worked example, then **Experiment design** to explain how the model and cutoff were selected before testing.
+4. Use **Data Visualisation** to show how common fraud is in each test population. Open **Features & labels** for a worked example, then **Experiment design** to explain how the model and cutoff were selected before testing.
 5. Open **Return evaluation**. Read the confusion matrix at the saved cutoff. Open **Compare models** to show all three candidates on the same test populations. Return to **Review decisions**. Switch to **Weaker signals** and explain why the same frozen model misses a larger share of fraud. Move the exploratory cutoff to demonstrate the workload trade-off.
 
 #### What exactly counts as fraud?
