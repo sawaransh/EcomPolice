@@ -20,7 +20,7 @@ FIELD_DETAILS = {
 
 
 def simulation_data(bundle):
-    st.title("Simulation data")
+    st.title("Data Visualisation")
     st.write("Each row is one submitted return. Explore the saved test populations used in Return evaluation.")
     population = st.selectbox("Test population", REGIMES)
     samples = bundle["samples"]
